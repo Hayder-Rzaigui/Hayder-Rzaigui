@@ -13,6 +13,8 @@
 - 🐛 Discovered and responsibly disclosed a **rate-limiting vulnerability in Orange Tunisia's SIM-swap process**
 - 🛠️ Built **HaXder** — an async subdomain discovery and attack-surface mapping tool for security researchers (48★, 13 forks)
 - 🛠️ Built **CyberNom** — a self-hosted threat intelligence & SOC monitoring platform (Go)
+- 📬 Built **MailPulse** — an IMAP mailbox monitoring tool: automatic message classification, CSV reporting, zero external dependencies
+- 🖨️ Co-building **GutenPwn** — a collaborative, in-progress printer security assessment framework (PJL/IPP/SMB protocol testing, authorized-testing context)
 - 🏆 International-level Taekwondo athlete, competing in high-level competitions
 
 ## 🔗 Rapid Fire
