@@ -15,14 +15,6 @@
 - 🛠️ Built **CyberNom** — a self-hosted threat intelligence & SOC monitoring platform (Go)
 - 📬 Built **MailPulse** — an IMAP mailbox monitoring tool: automatic message classification, CSV reporting, zero external dependencies
 - 🖨️ Co-building **GutenPwn** — a collaborative, in-progress printer security assessment framework (PJL/IPP/SMB protocol testing, authorized-testing context)
-- 🏆 International-level Taekwondo athlete, competing in high-level competitions
-
-## 🔗 Rapid Fire
-
-- 💼 **I'm currently working on:** 🔍 Recon tooling and threat intelligence pipelines
-- 🌱 **I'm currently learning:** 📚 Offensive security fundamentals, Logto, MetaBase
-- 💬 **Ask me about:** 🔐 OSINT, vulnerability disclosure, Go/Python security tooling
-- ⚡ **Fun fact:** 🥋 I compete in Taekwondo internationally and solve CTF challenges in my spare time
 
 ## 🔗 Skills
 
